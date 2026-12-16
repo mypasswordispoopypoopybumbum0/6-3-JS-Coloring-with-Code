@@ -5,24 +5,43 @@ void setup() {
 }
 
 
+var imageNum = 1; 
+
 //🟢Draw Procedure - Runs on Repeat
 void draw(){
-  fill(255,255,255);
-  strokeWeight(1);
-
+//11111111111111111111111111111111111111111111111111111111111111111111111
+if(imageNum == 1){
+  background(255,255,255,100);
+  fill(255,255,255)
+  ellipse(200,200, 300,300)
+  fill(0,0,0)
+  ellipse(140, 150, 15, 15);
+  ellipse(250, 150, 15, 15)
   //💡⬇️⬇️⬇️💡 Your Code For This Unit Goes Here
-  
-  // The ground
-  rect(0, 300, 400, 100);  
 
-  // The sun
-  ellipse(80, 64, 100, 100);  
 
-  // The snowman
-  ellipse(200, 300, 150, 150);
-  ellipse(200, 200, 100, 100);
-  ellipse(200, 120, 75, 75);
-  
+  ellipse(140, 150, 15, 15);
+  fill(0,0,0)
+  textSize(20)
+  text("hi please dont cilk me please", 50, 100);
+}
+
+//22222222222222222222222222222222222222222222222222222222222222222
+else if(imageNum ==2){
+  background(255,255,255,100);
+  fill(255,0,0)
+  ellipse(200,200, 300,300)
+  fill(0,0,0)
+  ellipse(140, 150, 15, 15);
+  ellipse(250, 150, 15, 15)
+line(130,100,185,140)
+line(267,100,220,140)
+
+textSize(20)
+text("now youve done it.", 25, 100)
+
+}
+
 
 }
 
@@ -41,6 +60,12 @@ void mousePressed(){
   var myText = "x: " + mouseX + "\ny: " + mouseY;
   text(myText, mouseX + 15, mouseY);
   console.log(myText);
+  
+}
+
+void mouseClicked(){
+  if(imageNum == 1){imageNum = 2}
+  else if(imageNum == 2){imageNum = 1}
 }
 
 //🟡Key Pressed Procedure - Runs When Keyboard Key is Pressed
@@ -58,6 +83,30 @@ void keyPressed(){
   if(key == 'g' || key == 'G'){
     fillR = 0;
     fillG = random(100,255);
+    fillB = 0;
+
+
+
+
+
+  }
+
+  if(key == 'b' || key == 'B'){
+    fillR = 0;
+    fillG = 0;
+    fillB = random(100,255);
+
+  }
+
+
+
+
+
+
+
+    if(key == 'p' || key == 'P'){
+    fillR = random(50,150);
+    fillG = fillR - fillR/4;
     fillB = 0;
   }
 }
